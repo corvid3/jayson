@@ -1,24 +1,24 @@
 [hewg]
-version = "0.4.0"
-type = "headers"
+version = '0.4.0'
+type = 'headers'
 
 [project]
-version = "0.2.0"
-org = "crow"
-name = "jayson"
-description = "single header json library for c++"
-authors = { "crow" }
+version = '0.2.0'
+org = 'crow'
+name = 'jayson'
+description = 'single header json library for c++'
+authors = ( 'crow' )
 
 [depends]
-internal = { }
-external = { }
+internal = ( )
+external = ( )
 
 [cxx]
-flags = { }
+flags = ( )
 std = 23
-sources = { }
+sources = ( )
 
 [c]
-flags = { }
+flags = ( )
 std = 17
-sources = { }
+sources = ( )
